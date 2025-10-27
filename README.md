@@ -19,6 +19,4 @@ Python 3.10+
 Conda (рекомендуется) или pip
 Аккаунт Telegram
 Токен бота от @BotFather
-1. Клонирование репозитория
-git clone https://github.com/kipetochek/deadline_TG_Bot
-cd deadline-tracker-bot
+
